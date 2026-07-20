@@ -1,0 +1,38 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 7 (bullet) p5: translation could not fit at readable size — UNPLACED, source kept: '• Подобряне на индивидуалните компетенции за мислене извън р…'
+⚠️  block 50 (line) p16: translation could not fit at readable size — UNPLACED, source kept: 'МИНИМУЛТ ВЛАЖЕН МИСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУ…'
+⚠️  block 56 (line) p17: translation could not fit at readable size — UNPLACED, source kept: 'МИНИМУЛТ ВЛАЖЕН МИСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУСТУ…'
+⚠️  block 69 (line) p20: translation could not fit at readable size — UNPLACED, source kept: 'НОВО СЕЙНИ КULTУРНО РАСТЕНИЕ В КОРОТЪК ЕЛЕКТРОНЕН ЕЛЕКТРОНЕН…'
+⚠️  block 76 (line) p21: translation could not fit at readable size — UNPLACED, source kept: 'НОВО СЕЙНИ КULTУРНО РАСТЕНИЕ В КОРОТЪК ЕЛЕКТРОНЕН ЕЛЕКТРОНЕН…'
+⚠️  block 186 (line) p44: translation could not fit at readable size — UNPLACED, source kept: 'В селското стопанство трендът сочи към по-големи'
+⚠️  block 385 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'за селското стопанство, в миналото включваше 135 дка'
+⚠️  block 414 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'За всички ирландски стада EBI беше 62 евро на дребно житно с…'
+⚠️  block 416 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'нaроден 2000 г. и нараснал до 160 евро през 2016 г.'
+⚠️  block 417 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'икономна модела, която лежи в основата на еко-'
+⚠️  block 419 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'народни генетични стойности, вътрешни за EBI. Тъй като'
+Retried suspicious lines: 0 (rejected: 0)
+⚠️  Layout fit: 0 block(s) truncated, 11 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 401/427 (skipped: 26, retried: 0, rejected: 0)
+Layout fit warnings: 0 truncated, 11 unplaced with source preserved, 0 dropped
+API calls made:  412
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/bg/Best-Practices_bg.pdf

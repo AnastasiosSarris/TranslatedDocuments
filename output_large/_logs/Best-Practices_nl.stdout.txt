@@ -1,0 +1,34 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 185 (line) p44: translation could not fit at readable size — UNPLACED, source kept: 'LEGO, en begon met het testen van LEAN-hulpmiddelen die werd…'
+⚠️  block 328 (line) p72: translation could not fit at readable size — UNPLACED, source kept: 'DE GESCHIEDENIS VAN HET GESCHIEDENIS VAN HET GESCHIEDENIS VA…'
+⚠️  block 335 (line) p73: translation could not fit at readable size — UNPLACED, source kept: 'DE GESCHIEDENIS VAN HET GESCHIEDENIS VAN HET GESCHIEDENIS VA…'
+⚠️  block 383 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'Het Oberfeldter terrein, in de buurt van de stad en in gebru…'
+⚠️  block 385 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'voor landbouw, in het passende verleden inclusief 135 ha'
+⚠️  block 414 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'Voor alle Ierse kudden was het EBI 62 euro per jonge vrouwel…'
+⚠️  block 417 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'economisch model dat het ecologisch systeem ondersteunt'
+Retried suspicious lines: 11 (rejected: 10)
+⚠️  Layout fit: 0 block(s) truncated, 7 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 395/427 (skipped: 32, retried: 11, rejected: 10)
+Layout fit warnings: 0 truncated, 7 unplaced with source preserved, 0 dropped
+API calls made:  423
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/nl/Best-Practices_nl.pdf

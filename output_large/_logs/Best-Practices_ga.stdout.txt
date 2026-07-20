@@ -1,0 +1,64 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 35 (paragraph) p11: translation could not fit at readable size — UNPLACED, source kept: 'Mála ar mórán do chuid comhlachtaí ASYST a bhfuair gutha ó c…'
+⚠️  block 54 (paragraph) p16: translation could not fit at readable size — UNPLACED, source kept: 'I diris an chloechta ar bheith iomaí bainc ar leith ar fhorb…'
+⚠️  block 55 (paragraph) p16: translation could not fit at readable size — UNPLACED, source kept: 'I dirigeadh triail sraithe ar thuras ar ghearrthuras in Víng…'
+⚠️  block 60 (paragraph) p17: translation could not fit at readable size — UNPLACED, source kept: 'Tríthusaíonn an tionscnamh i gceimhleithne go dtíscéalaíonn …'
+⚠️  block 79 (paragraph) p21: translation could not fit at readable size — UNPLACED, source kept: 'I diris i NL, cuireodh Rens marcáil agus tacaíocht a chuiret…'
+⚠️  block 81 (paragraph) p21: translation could not fit at readable size — UNPLACED, source kept: 'Nan sliochtáin a bhfuair airm ar DQG bhfuair sliochtáin eola…'
+⚠️  block 102 (paragraph) p25: translation could not fit at readable size — UNPLACED, source kept: 'I diríon Anna dei Sapori, bhuelas an t-ardchúiseoir Castelnu…'
+⚠️  block 104 (paragraph) p25: translation could not fit at readable size — UNPLACED, source kept: 'Agus leis an AIAB, stráir ar Fhorbairt an Mhúlim Chastelnuov…'
+⚠️  block 122 (line) p30: translation could not fit at readable size — UNPLACED, source kept: 'ZKQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZ…'
+⚠️  block 127 (line) p31: translation could not fit at readable size — UNPLACED, source kept: 'ZKZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQZQ…'
+⚠️  block 147 (paragraph) p34: translation could not fit at readable size — UNPLACED, source kept: 'Is iomlán príomha ar Orti ETICI an tógáil a chéim chun comhc…'
+⚠️  block 150 (paragraph) p35: translation could not fit at readable size — UNPLACED, source kept: 'Is iomlán is fearr den tionscní sin a bheith ag cruthaíocht …'
+⚠️  block 153 (paragraph) p35: translation could not fit at readable size — UNPLACED, source kept: 'agus cuirtear an t-iasc agus na teachdaidheacha agus an scéa…'
+⚠️  block 185 (line) p44: translation could not fit at readable size — UNPLACED, source kept: 'LEGO, agus tosoda iarrachtaí ar bhoscaí LEAN a bhí uait'
+⚠️  block 188 (paragraph) p44: translation could not fit at readable size — UNPLACED, source kept: 'agus bheith i bhfad níos lú. I measc na bhfuarthainn, tharla…'
+⚠️  block 189 (paragraph) p44: translation could not fit at readable size — UNPLACED, source kept: 'Sliocht an t-úsáid LEAN agus SOP ar fhódáin bheith ann idir …'
+⚠️  block 196 (paragraph) p45: translation could not fit at readable size — UNPLACED, source kept: 'LEAN is amharc ar y gcur síos a dhéanann buntáisteach ar an …'
+⚠️  block 197 (paragraph) p45: translation could not fit at readable size — UNPLACED, source kept: 'próiseáil, stoclár, gceartóidh agus boulacha, gluaisimh, agu…'
+⚠️  block 213 (paragraph) p48: translation could not fit at readable size — UNPLACED, source kept: 'I dirigeadh i diridh i diridh i diridh i diridh i diridh i d…'
+⚠️  block 223 (paragraph) p50: translation could not fit at readable size — UNPLACED, source kept: 'Is iomlán bheith go mór i ngníomh a chéad-éadon don chumanna…'
+⚠️  block 244 (paragraph) p53: translation could not fit at readable size — UNPLACED, source kept: '• Iomlán ar costaí, mar a chéim leis an mbunús a chéim a ché…'
+⚠️  block 267 (paragraph) p59: translation could not fit at readable size — UNPLACED, source kept: 'Snaidhm an t-éadnach AHA tá ceithniú ar chúlra daoine ar trí…'
+⚠️  block 287 (paragraph) p62: translation could not fit at readable size — UNPLACED, source kept: "D'fheisíonn RITA (Réidh Rangach agus Tiontú Aontóideach sa G…"
+⚠️  block 292 (paragraph) p63: translation could not fit at readable size — UNPLACED, source kept: 'i ndeirgheas an 70id thar ceapadh i diridh an t-achartha. Ní…'
+⚠️  block 293 (paragraph) p63: translation could not fit at readable size — UNPLACED, source kept: 'Ceadnaíonn an tosadh agus an t-iasma ar feadh troid chun tro…'
+⚠️  block 307 (paragraph) p66: translation could not fit at readable size — UNPLACED, source kept: 'Is é aonair iarrthainn agus mar a dhéanann siad iarrthainn a…'
+⚠️  block 312 (paragraph) p67: translation could not fit at readable size — UNPLACED, source kept: 'agus Dícheall Dúcháil (Ollscoil na hÉireann, Gaillimh). Mar …'
+⚠️  block 330 (paragraph) p72: translation could not fit at readable size — UNPLACED, source kept: 'Le hEag 400ha, tá Séamuis Van den Borne páirtíocht ar leith …'
+⚠️  block 354 (paragraph) p76: translation could not fit at readable size — UNPLACED, source kept: 'Chunas i dteilsíocht a bheith ag dul i dteicneolaíocht i ngn…'
+⚠️  block 377 (bullet) p81: translation could not fit at readable size — UNPLACED, source kept: '• Cruthlannas atá cael é a bheith ina gcomhluadú ar a bheith…'
+⚠️  block 382 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'companach i ngluaisteoir a bhfuair an t-iaschadh ar a dtugas'
+⚠️  block 389 (paragraph) p82: translation could not fit at readable size — UNPLACED, source kept: 'ba thóg an t-éadan in 1944. D’fhóglaigh an buntáisteacht ar …'
+⚠️  block 390 (paragraph) p82: translation could not fit at readable size — UNPLACED, source kept: 'Is tAonad Hofgut Oberfeld is múltafhlyg ffarm ar cheimhleogt…'
+⚠️  block 393 (paragraph) p83: translation could not fit at readable size — UNPLACED, source kept: 'Mooradhóin Oberfeld bhfuair aird leis an mbeartas a bhfuair …'
+⚠️  block 409 (paragraph) p86: translation could not fit at readable size — UNPLACED, source kept: 'Ag baint amach as Gníomhainn Buaithidh Eacainn (EBI) náis i …'
+⚠️  block 414 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'Don gach chlúdach Gaeilge, bhí EBI riamh €62 ina gceann a gc…'
+⚠️  block 418 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'i 2016, ceadaíonn Larry grúpa EBI den fhad i gcás 159 eur ag…'
+Retried suspicious lines: 22 (rejected: 11)
+⚠️  Layout fit: 0 block(s) truncated, 37 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 364/427 (skipped: 63, retried: 22, rejected: 11)
+Layout fit warnings: 0 truncated, 37 unplaced with source preserved, 0 dropped
+API calls made:  434
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/ga/Best-Practices_ga.pdf

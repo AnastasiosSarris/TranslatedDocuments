@@ -1,0 +1,34 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 126 (paragraph) p30: translation could not fit at readable size — UNPLACED, source kept: 'FARMER BUDUJE SVOJU STAVBU LENIVÝ ROK, LEN PAR KRÁTKYCH ROZP…'
+⚠️  block 296 (line) p64: translation could not fit at readable size — UNPLACED, source kept: 'ale to je tiež biele a veľmi pevné zemiakové zemiakové zemia…'
+⚠️  block 384 (line) p82: translation could not fit at readable size — UNPLACED, source kept: '„Demeter“ a smernice pre ekologickú poľnohospodárstvo'
+⚠️  block 385 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'na poľnohospodárstvo, v minulosti zahrňovalo 135 ha'
+⚠️  block 387 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'poľnohospodárskej půde a veľkom dojovom stave, ale'
+⚠️  block 417 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'ekonomického modelu, ktorý je základom pre ekológiu'
+⚠️  block 419 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'genetické hodnoty pre odberateľské vlastnosti neoddeliteľné …'
+Retried suspicious lines: 8 (rejected: 8)
+⚠️  Layout fit: 0 block(s) truncated, 7 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 397/427 (skipped: 30, retried: 8, rejected: 8)
+Layout fit warnings: 0 truncated, 7 unplaced with source preserved, 0 dropped
+API calls made:  420
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/sk/Best-Practices_sk.pdf

@@ -1,0 +1,22 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/300
+Translating lines: 50/300
+Translating lines: 75/300
+Translating lines: 100/300
+Translating lines: 125/300
+Translating lines: 150/300
+Translating lines: 175/300
+Translating lines: 200/300
+Translating lines: 225/300
+Translating lines: 250/300
+Translating lines: 275/300
+Translating lines: 300/300
+⚠️  block 41 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '4.6 Réglementation relative à la mise en place du soutien à …'
+Retried suspicious lines: 18 (rejected: 18)
+⚠️  Layout fit: 0 block(s) truncated, 1 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 278/300 (skipped: 22, retried: 18, rejected: 18)
+Layout fit warnings: 0 truncated, 1 unplaced with source preserved, 0 dropped
+API calls made:  315
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/fr/Netpoulsafe_ENG_final_fr.pdf

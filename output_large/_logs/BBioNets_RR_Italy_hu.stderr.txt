@@ -1,0 +1,1 @@
+PDF translation is not supported for formula-heavy or equation-heavy documents.

@@ -1,0 +1,31 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/300
+Translating lines: 50/300
+Translating lines: 75/300
+Translating lines: 100/300
+Translating lines: 125/300
+Translating lines: 150/300
+Translating lines: 175/300
+Translating lines: 200/300
+Translating lines: 225/300
+Translating lines: 250/300
+Translating lines: 275/300
+Translating lines: 300/300
+⚠️  block 23 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.1 Praxisblätter zur Unterstützung von Landwirten bei der U…'
+⚠️  block 29 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.7 Online-Frühstücksbesprechung der Tiergesundheitsmannscha…'
+⚠️  block 32 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.10 Aufwendungen im Zusammenhang mit einem betroffenen Betr…'
+⚠️  block 39 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '4.4 Beteiligungsorientierter Ansatz zur besseren Unterstützu…'
+⚠️  block 58 (line) p6: translation could not fit at readable size — UNPLACED, source kept: '6,3 Wege zur Verringerung der damit verbundenen Risiken, die…'
+⚠️  block 96 (line) p8: translation could not fit at readable size — UNPLACED, source kept: '\uf0b7 Keine Hühnerhaltung im Innenbereich auf der Baustelle'
+⚠️  block 144 (paragraph) p11: translation could not fit at readable size — UNPLACED, source kept: 'Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp Sp …'
+⚠️  block 216 (label) p37: translation could not fit at readable size — UNPLACED, source kept: 'Verknüpfungen:'
+⚠️  block 220 (title) p38: translation could not fit at readable size — UNPLACED, source kept: '3.10 Aufwendungen im Zusammenhang mit einem betroffenen Betr…'
+⚠️  block 271 (title) p108: translation could not fit at readable size — UNPLACED, source kept: '6.3 Wege zur Verringerung der damit verbundenen Risiken, die…'
+Retried suspicious lines: 15 (rejected: 15)
+⚠️  Layout fit: 0 block(s) truncated, 10 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 272/300 (skipped: 28, retried: 15, rejected: 15)
+Layout fit warnings: 0 truncated, 10 unplaced with source preserved, 0 dropped
+API calls made:  312
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/de/Netpoulsafe_ENG_final_de.pdf

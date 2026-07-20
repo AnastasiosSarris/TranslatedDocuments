@@ -1,0 +1,29 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 416 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'syntynyt vuonna 2000 ja kasvanut 160 € vuoteen 2016 asti.'
+⚠️  block 419 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'taloudellisten sääntöjen sisäisiä kantasukuja EBI:n suhteen.'
+Retried suspicious lines: 6 (rejected: 5)
+⚠️  Layout fit: 0 block(s) truncated, 2 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 405/427 (skipped: 22, retried: 6, rejected: 5)
+Layout fit warnings: 0 truncated, 2 unplaced with source preserved, 0 dropped
+API calls made:  418
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/fi/Best-Practices_fi.pdf

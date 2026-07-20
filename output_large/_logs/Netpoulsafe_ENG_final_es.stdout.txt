@@ -1,0 +1,24 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/300
+Translating lines: 50/300
+Translating lines: 75/300
+Translating lines: 100/300
+Translating lines: 125/300
+Translating lines: 150/300
+Translating lines: 175/300
+Translating lines: 200/300
+Translating lines: 225/300
+Translating lines: 250/300
+Translating lines: 275/300
+Translating lines: 300/300
+⚠️  block 14 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '1 INTRODUCCIÓN DEL MANUA. . . . . . . . . . . . . . . . . . …'
+⚠️  block 29 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.7 Reunión en línea del equipo de salud de la granja utiliz…'
+⚠️  block 41 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '4.6 Establecimiento del reglamento para el apoyo a la implem…'
+Retried suspicious lines: 14 (rejected: 14)
+⚠️  Layout fit: 0 block(s) truncated, 3 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 280/300 (skipped: 20, retried: 14, rejected: 14)
+Layout fit warnings: 0 truncated, 3 unplaced with source preserved, 0 dropped
+API calls made:  311
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/es/Netpoulsafe_ENG_final_es.pdf

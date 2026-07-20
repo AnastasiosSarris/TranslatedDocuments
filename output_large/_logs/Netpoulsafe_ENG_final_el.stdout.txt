@@ -1,0 +1,29 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/300
+Translating lines: 50/300
+Translating lines: 75/300
+Translating lines: 100/300
+Translating lines: 125/300
+Translating lines: 150/300
+Translating lines: 175/300
+Translating lines: 200/300
+Translating lines: 225/300
+Translating lines: 250/300
+Translating lines: 275/300
+Translating lines: 300/300
+⚠️  block 4 (line) p1: translation could not fit at readable size — UNPLACED, source kept: 'Αυτό το έργο έχει εξοπλιστεί με χρηματοδότηση από την Ευρωπα…'
+⚠️  block 23 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.1 Πρακτικές οδηγίες για τη βοήθεια των agrών στη διαχείρισ…'
+⚠️  block 29 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.7 Σύσκεψη ομάδας υγείας γεωργικής εκμετάλευσης εν γένει με…'
+⚠️  block 44 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '4.9 Πρακτικό εργαλείο για την αξιολόγηση της αποτελεφούχας τ…'
+⚠️  block 59 (line) p6: translation could not fit at readable size — UNPLACED, source kept: '6.4 Πρόληψη διασυνδεδεμένης μόλυνσης σε γεωργικές εκμεταλλεύ…'
+⚠️  block 217 (line) p37: translation could not fit at readable size — UNPLACED, source kept: 'Κάντε κλικ εδώ για περισσότερες πληροφορίες για την παραγωγή…'
+⚠️  block 241 (title) p71: translation could not fit at readable size — UNPLACED, source kept: '4.9 Πρακτικό εργαλείο για την αξιολόγηση της αποτελεσματικότ…'
+⚠️  block 257 (line) p95: translation could not fit at readable size — UNPLACED, source kept: 'Κάντε κλικ εδώ για περισσότερες πληροφορίες σχετικά με την ε…'
+Retried suspicious lines: 17 (rejected: 17)
+⚠️  Layout fit: 0 block(s) truncated, 8 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 272/300 (skipped: 28, retried: 17, rejected: 17)
+Layout fit warnings: 0 truncated, 8 unplaced with source preserved, 0 dropped
+API calls made:  314
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/el/Netpoulsafe_ENG_final_el.pdf

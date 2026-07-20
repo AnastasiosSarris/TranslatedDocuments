@@ -1,0 +1,35 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 103 (paragraph) p25: translation could not fit at readable size — UNPLACED, source kept: 'piirkond. Aitäh, väikeses rühmas toimunud aktiivsed tootjad,…'
+⚠️  block 284 (line) p62: translation could not fit at readable size — UNPLACED, source kept: 'YAM – HAIGE TÕBEMISES TÕBEMISES TÕBEMISES TÕBEMISES TÕBEMISE…'
+⚠️  block 385 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'eelmiste aegade põllumajanduseks, kuhu kuuluvad 135 ha'
+⚠️  block 386 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'Aastat 2009. Uus kogu ja kooma toodetavate võõrastatud kogu'
+⚠️  block 415 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'Teagasci uuringute toimetajad arendasid ekoloogiliseks'
+⚠️  block 416 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'sündinud aastal 2000 ja suurendatud 2016. aastal 160 € võrra…'
+⚠️  block 419 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'majanduslike sissetulekute sisemised väärtused EBI-s. The'
+⚠️  block 422 (paragraph) p87: translation could not fit at readable size — UNPLACED, source kept: 'Larry sai seotud EBI-ga, kuna kuigi tema küülikud toidetavad…'
+Retried suspicious lines: 9 (rejected: 9)
+⚠️  Layout fit: 0 block(s) truncated, 8 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 395/427 (skipped: 32, retried: 9, rejected: 9)
+Layout fit warnings: 0 truncated, 8 unplaced with source preserved, 0 dropped
+API calls made:  421
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/et/Best-Practices_et.pdf

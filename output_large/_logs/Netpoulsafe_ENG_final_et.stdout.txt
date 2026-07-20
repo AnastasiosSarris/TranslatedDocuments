@@ -1,0 +1,28 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/300
+Translating lines: 50/300
+Translating lines: 75/300
+Translating lines: 100/300
+Translating lines: 125/300
+Translating lines: 150/300
+Translating lines: 175/300
+Translating lines: 200/300
+Translating lines: 225/300
+Translating lines: 250/300
+Translating lines: 275/300
+Translating lines: 300/300
+⚠️  block 9 (paragraph) p3: translation could not fit at readable size — UNPLACED, source kept: 'Seetavadustes toiduainete tootmise süsteemides põhineva koha…'
+⚠️  block 25 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.3 Tööpersonalide veterinaar- ja erilise biohoidlikkuse kon…'
+⚠️  block 29 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.7 Veebipõllumajandusliku tervise kindlustamise kohtumine p…'
+⚠️  block 59 (line) p6: translation could not fit at readable size — UNPLACED, source kept: '6.4 Kogu lihatoidukate kogu lihatoidukate põllumetsetuses to…'
+⚠️  block 64 (paragraph) p6: translation could not fit at readable size — UNPLACED, source kept: '8 FAKTID, MIS KOHALDADA KORRIGEERKORRIGEERITAKS KONTROLLIMÕÕ…'
+⚠️  block 85 (paragraph) p7: translation could not fit at readable size — UNPLACED, source kept: 'Kuna on oluline, et animatel oleks tugev immuunsüsteem, kuid…'
+⚠️  block 96 (line) p8: translation could not fit at readable size — UNPLACED, source kept: '\uf0b7 Keskpaikas ei tohi olla kogu linnas koytaselgsete linnade …'
+Retried suspicious lines: 20 (rejected: 19)
+⚠️  Layout fit: 0 block(s) truncated, 7 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 271/300 (skipped: 29, retried: 20, rejected: 19)
+Layout fit warnings: 0 truncated, 7 unplaced with source preserved, 0 dropped
+API calls made:  317
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/et/Netpoulsafe_ENG_final_et.pdf

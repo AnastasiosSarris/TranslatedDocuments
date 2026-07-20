@@ -1,0 +1,19 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/300
+Translating lines: 50/300
+Translating lines: 75/300
+Translating lines: 100/300
+Translating lines: 125/300
+Translating lines: 150/300
+Translating lines: 175/300
+Translating lines: 200/300
+Translating lines: 225/300
+Translating lines: 250/300
+Translating lines: 275/300
+Translating lines: 300/300
+Retried suspicious lines: 15 (rejected: 15)
+Source language: en
+Blocks translated: 282/300 (skipped: 18, retried: 15, rejected: 15)
+API calls made:  312
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/cs/Netpoulsafe_ENG_final_cs.pdf

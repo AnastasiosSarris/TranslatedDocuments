@@ -1,0 +1,34 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 95 (paragraph) p24: translation could not fit at readable size — UNPLACED, source kept: 'EGY TÖBBFUNKCIÓS BÕVIZET, MERT A CILENTO BIO-TERÜLETEN RÉSZE…'
+⚠️  block 101 (paragraph) p25: translation could not fit at readable size — UNPLACED, source kept: 'EGY TÖBBFUNKCIÓS BÕVIZET, MERT A CILENTO BIO-TERÜLETEN RÉSZE…'
+⚠️  block 358 (line) p77: translation could not fit at readable size — UNPLACED, source kept: 'NEMZETI NEMZETI NEMZETI NEMZETI NEMZETI NEMZETI NEMZETI NEMZ…'
+⚠️  block 384 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'A „Demeter“-irányelv és az organikus landgazdasági irányelv'
+⚠️  block 387 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'mezőgazdasági föld és nagy tejelő állatállomány, de'
+⚠️  block 414 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'Az összes ír állomás esetében az EBI 62 euró volt hegedűnkén…'
+⚠️  block 417 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'az öko-gazdasági modellt, amely alapját képezi a gazdasági m…'
+Retried suspicious lines: 5 (rejected: 4)
+⚠️  Layout fit: 0 block(s) truncated, 7 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 401/427 (skipped: 26, retried: 5, rejected: 4)
+Layout fit warnings: 0 truncated, 7 unplaced with source preserved, 0 dropped
+API calls made:  417
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/hu/Best-Practices_hu.pdf

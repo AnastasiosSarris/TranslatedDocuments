@@ -1,0 +1,32 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 185 (line) p44: translation could not fit at readable size — UNPLACED, source kept: 'LEGO i započeo testiranje alata za LEAN koji se koriste'
+⚠️  block 293 (paragraph) p63: translation could not fit at readable size — UNPLACED, source kept: 'Sudjeljivanje misaonih procesa i planiranja između ACTA i CI…'
+⚠️  block 384 (line) p82: translation could not fit at readable size — UNPLACED, source kept: '„Demeter“ i smjernice organskog poljoprivrednog gospodarenja'
+⚠️  block 415 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'Znanstvena istraživanja Teagasc-a razvila su ekološko'
+⚠️  block 416 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'rođen 2000. godine i povećao se na 160 € 2016. godine.'
+Retried suspicious lines: 8 (rejected: 7)
+⚠️  Layout fit: 0 block(s) truncated, 5 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 400/427 (skipped: 27, retried: 8, rejected: 7)
+Layout fit warnings: 0 truncated, 5 unplaced with source preserved, 0 dropped
+API calls made:  420
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/hr/Best-Practices_hr.pdf

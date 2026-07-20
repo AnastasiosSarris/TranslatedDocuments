@@ -1,0 +1,31 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 7 (bullet) p5: translation could not fit at readable size — UNPLACED, source kept: '• Fortalecimiento de las competencias individuales para pens…'
+⚠️  block 185 (line) p44: translation could not fit at readable size — UNPLACED, source kept: 'LEGO, y comenzó a probar herramientas LEAN utilizadas'
+⚠️  block 387 (line) p82: translation could not fit at readable size — UNPLACED, source kept: 'de terreno cultivable y un gran granero de ordeño, pero'
+⚠️  block 414 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'Para todas las poblaciones irlandesas, el BEI fue de 62 € po…'
+Retried suspicious lines: 6 (rejected: 6)
+⚠️  Layout fit: 0 block(s) truncated, 4 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 402/427 (skipped: 25, retried: 6, rejected: 6)
+Layout fit warnings: 0 truncated, 4 unplaced with source preserved, 0 dropped
+API calls made:  418
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/es/Best-Practices_es.pdf

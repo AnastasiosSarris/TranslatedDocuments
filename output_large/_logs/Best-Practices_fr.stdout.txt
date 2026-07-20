@@ -1,0 +1,30 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 7 (bullet) p5: translation could not fit at readable size — UNPLACED, source kept: '• Renforcer les compétences individuelles pour penser au-del…'
+⚠️  block 186 (line) p44: translation could not fit at readable size — UNPLACED, source kept: 'En agriculture, la tendance va vers des surfaces plus grande…'
+⚠️  block 414 (line) p87: translation could not fit at readable size — UNPLACED, source kept: "Pour tous les troupeaux irlandais, le BEI s'élevait à 62 € p…"
+Retried suspicious lines: 5 (rejected: 5)
+⚠️  Layout fit: 0 block(s) truncated, 3 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 404/427 (skipped: 23, retried: 5, rejected: 5)
+Layout fit warnings: 0 truncated, 3 unplaced with source preserved, 0 dropped
+API calls made:  417
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/fr/Best-Practices_fr.pdf

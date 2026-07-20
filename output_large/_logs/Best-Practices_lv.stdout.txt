@@ -1,0 +1,31 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/427
+Translating lines: 50/427
+Translating lines: 75/427
+Translating lines: 100/427
+Translating lines: 125/427
+Translating lines: 150/427
+Translating lines: 175/427
+Translating lines: 200/427
+Translating lines: 225/427
+Translating lines: 250/427
+Translating lines: 275/427
+Translating lines: 300/427
+Translating lines: 325/427
+Translating lines: 350/427
+Translating lines: 375/427
+Translating lines: 400/427
+Translating lines: 425/427
+Translating lines: 427/427
+⚠️  block 330 (paragraph) p72: translation could not fit at readable size — UNPLACED, source kept: 'Ar 400 ha, Jakobs Vanden Borne ir lielmērķa kartupeļu audzēt…'
+⚠️  block 384 (line) p82: translation could not fit at readable size — UNPLACED, source kept: '„Demēter“ un organiskās agrārās ražošanas direktīvas'
+⚠️  block 415 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'Teagasc pētniecības pētnieki izstrādāja ekoloģisko'
+⚠️  block 416 (line) p87: translation could not fit at readable size — UNPLACED, source kept: 'dzimis 2000. gadā un palielinājās līdz 160 eiro 2016. gadā.'
+Retried suspicious lines: 5 (rejected: 5)
+⚠️  Layout fit: 0 block(s) truncated, 4 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 403/427 (skipped: 24, retried: 5, rejected: 5)
+Layout fit warnings: 0 truncated, 4 unplaced with source preserved, 0 dropped
+API calls made:  417
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/lv/Best-Practices_lv.pdf

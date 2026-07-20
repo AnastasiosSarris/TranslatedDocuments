@@ -1,0 +1,31 @@
+Connecting to LLM API: https://26ttp824nm2v9a-8000.proxy.runpod.net/v1
+Using model: qwen3-30b-a3b-awq
+Translating lines: 25/300
+Translating lines: 50/300
+Translating lines: 75/300
+Translating lines: 100/300
+Translating lines: 125/300
+Translating lines: 150/300
+Translating lines: 175/300
+Translating lines: 200/300
+Translating lines: 225/300
+Translating lines: 250/300
+Translating lines: 275/300
+Translating lines: 300/300
+⚠️  block 23 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.1 Практични листове за подпомагане на фермерите при управл…'
+⚠️  block 25 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.3 Контролиране от страна на персонала ветеринарни медицини…'
+⚠️  block 28 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.6 Проверки по биосигурността (от страна на заинтересованит…'
+⚠️  block 29 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '3.7 Насрещно съвещание на екип от специалисти по здравето на…'
+⚠️  block 41 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '4.6 Настроене на регулаторна рамка за подпомагане на изпълне…'
+⚠️  block 43 (line) p5: translation could not fit at readable size — UNPLACED, source kept: '4.8 Подобряне на биологичната сигурност чрез екип от няколко…'
+⚠️  block 57 (line) p6: translation could not fit at readable size — UNPLACED, source kept: '6.2 Управление водните ресурси и свързаното с тях отопряне –…'
+⚠️  block 59 (line) p6: translation could not fit at readable size — UNPLACED, source kept: '6.4 Предпазване на кръстосаното замърсяване на ферми със сел…'
+⚠️  block 207 (title) p19: translation could not fit at readable size — UNPLACED, source kept: '3.3 Контролен преглед от страна на ветеринарни служители, ра…'
+⚠️  block 270 (title) p105: translation could not fit at readable size — UNPLACED, source kept: '6.2 Управление на водните ресурси и свързаното с това санита…'
+Retried suspicious lines: 16 (rejected: 16)
+⚠️  Layout fit: 0 block(s) truncated, 10 block(s) unplaced with source preserved.
+Source language: en
+Blocks translated: 271/300 (skipped: 29, retried: 16, rejected: 16)
+Layout fit warnings: 0 truncated, 10 unplaced with source preserved, 0 dropped
+API calls made:  313
+PDF output:      /home/beast-admin/PycharmProjects/omnilingua/output_large/bg/Netpoulsafe_ENG_final_bg.pdf
